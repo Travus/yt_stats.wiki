@@ -4,7 +4,7 @@ The status endpoint shows information relating to the REST API, as well as the c
 ---
 
 ## Parameters
-* `key` - Optional, YouTube Data v3 enabled key. See [here](Home.md#getting-a-youtube-api-key) for more information.
+* `key` - Optional, YouTube Data v3 enabled key. See [[here|Home#getting-a-youtube-api-key]] for more information.
 
 ---
 

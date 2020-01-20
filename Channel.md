@@ -4,8 +4,8 @@ The channel endpoint shows information and statistics about YouTube channels.
 ---
 
 ## Parameters
-* `key` - Required, YouTube Data v3 enabled key. See [here](Home.md#getting-a-youtube-api-key) for more information.
-* `id` - Required, Between 1 and 50 comma separated [Channel IDs](Getting-IDs.md#channel-ids).
+* `key` - Required, YouTube Data v3 enabled key. See [[here|Home#getting-a-youtube-api-key]] for more information.
+* `id` - Required, Between 1 and 50 comma separated [[Channel IDs|Getting-IDs#channel-ids]].
 
 ---
 

@@ -1,5 +1,5 @@
 # Getting IDs
-Most things in this REST API require one or more YouTube IDs. (Not to be confused with the [YouTube key](Home.md#getting-a-youtube-api-key).) Getting these keys is mostly rather easy as most of them are located in the URL. This little section of the wiki will go over where to find the different YouTube IDs.
+Most things in this REST API require one or more YouTube IDs. (Not to be confused with the [[YouTube key|Home#getting-a-youtube-api-key]].) Getting these keys is mostly rather easy as most of them are located in the URL. This little section of the wiki will go over where to find the different YouTube IDs.
 
 ### Channel IDs
 Channel IDs can mostly be retrieved from the channel URL:  

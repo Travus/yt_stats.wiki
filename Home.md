@@ -32,13 +32,13 @@ With this new API key you can now use this REST API by supplying it to key field
 All parameters inside square brackets `[]` are optional.  
 Values inside angle brackets `<>` are placeholders for values.  
 Values in parenthesis `()` are a choice between the listed values and default to the first.  
-For comment filtering in the comments endpoint, see [the comments](Comments.md) wiki page.
+For comment filtering in the comments endpoint, see [[the comments|Comments]] wiki page.
 
 For information on the different endpoint responses please look at the corresponding wiki page for the endpoint you want more information on.  
 
 **Endpoint specific wiki pages:**
-* [Status Endpoint](Status.md)
-* [Channel Endpoint](Channel.md)
-* [Playlist Endpoint](Playlist.md)
-* [Video Endpoint](Video.md)
-* [Comments Endpoint](Comments.md)
+* [[Status Endpoint|Status]]
+* [[Channel Endpoint|Channel]]
+* [[Playlist Endpoint|Playlist]]
+* [[Video Endpoint|Video]]
+* [[Comments Endpoint|Comments]]

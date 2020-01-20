@@ -4,8 +4,8 @@ The comments endpoint lists all comments and replies of a video. These can be fi
 ---
 
 ## Parameters
-* `key` - Required, YouTube Data v3 enabled key. See [here](Home.md#getting-a-youtube-api-key) for more information.
-* `id` - Required, The [Video ID](Getting-IDs.md#video-ids) of the video.
+* `key` - Required, YouTube Data v3 enabled key. See [[here|Home#getting-a-youtube-api-key]] for more information.
+* `id` - Required, The [[Video ID|Getting-IDs#video-ids]] of the video.
 
 ---
 

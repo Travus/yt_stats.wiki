@@ -4,8 +4,8 @@ The video endpoint provides information of between 1 to 50 videos and can even c
 ---
 
 ## Parameters
-* `key` - Required, YouTube Data v3 enabled key. See [here](Home.md#getting-a-youtube-api-key) for more information.
-* `id` - Required, Between 1 and 50 comma separated [Video IDs](Getting-IDs.md#video-ids).
+* `key` - Required, YouTube Data v3 enabled key. See [[here|Home#getting-a-youtube-api-key]] for more information.
+* `id` - Required, Between 1 and 50 comma separated [[Video IDs|Getting-IDs#video-ids]].
 * `stats` - Optional, Boolean on if overall statistics are wanted. Defaults to false.
 
 ---

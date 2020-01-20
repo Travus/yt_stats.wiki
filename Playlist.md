@@ -4,8 +4,8 @@ The playlist endpoint gives information on between 1 and 50 playlists and can pr
 ---
 
 ## Parameters
-* `key` - Required, YouTube Data v3 enabled key. See [here](Home.md#getting-a-youtube-api-key) for more information.
-* `id` - Required, Between 1 and 50 comma separated [Playlist IDs](Getting-IDs.md#playlist-ids).
+* `key` - Required, YouTube Data v3 enabled key. See [[here|Home#getting-a-youtube-api-key]] for more information.
+* `id` - Required, Between 1 and 50 comma separated [[Playlist IDs|Getting-IDs#playlist-ids]].
 * `videos` - Optional, Boolean on if per-video statistics are wanted. Defaults to true.
 * `stats` - Optional, Boolean on if overall statistics are wanted. Defaults to true.
 
