@@ -44,11 +44,6 @@ The playlist endpoint gives information on between 1 and 50 playlists and can pr
         "least_liked_video": "dPGq4SB04iQ",                   // Overall statistics
         "least_likes": 61,                                    // Overall statistics
         "average_likes": 864,                                 // Overall statistics
-        "most_disliked_video": "6R6UO_a34FM",                 // Overall statistics
-        "most_dislikes": 480,                                 // Overall statistics
-        "least_disliked_video": "CnoE4WY0UG4",                // Overall statistics
-        "least_dislikes": 0,                                  // Overall statistics
-        "average_dislikes": 45,                               // Overall statistics
         "most_commented_video": "6R6UO_a34FM",                // Overall statistics
         "most_comments": 1695,                                // Overall statistics
         "least_commented_video": "CnoE4WY0UG4",               // Overall statistics
@@ -66,7 +61,6 @@ The playlist endpoint gives information on between 1 and 50 playlists and can pr
           "duration": 238,                                    // Video duration in seconds
           "view_count": 14148,                                // Video statistics
           "like_count": 427,                                  // Video statistics
-          "dislike_count": 16,                                // Video statistics
           "comment_count": 49                                 // Video statistics
         }
       ]

@@ -33,11 +33,6 @@ The video endpoint provides information of between 1 to 50 videos and can even c
     "least_liked_video": "zqfZs3Z7vy8",                 // Overall statistics
     "least_likes": 427,                                 // Overall statistics
     "average_likes": 445,                               // Overall statistics
-    "most_disliked_video": "zqfZs3Z7vy8",               // Overall statistics
-    "most_dislikes": 16,                                // Overall statistics
-    "least_disliked_video": "zCO8QOrz0b4",              // Overall statistics
-    "least_dislikes": 10,                               // Overall statistics
-    "average_dislikes": 13,                             // Overall statistics
     "most_commented_video": "zCO8QOrz0b4",              // Overall statistics
     "most_comments": 77,                                // Overall statistics
     "least_commented_video": "zqfZs3Z7vy8",             // Overall statistics
@@ -55,7 +50,6 @@ The video endpoint provides information of between 1 to 50 videos and can even c
       "duration": 238,                                  // Video duration in seconds
       "view_count": 14148,                              // Video statistics
       "like_count": 427,                                // Video statistics
-      "dislike_count": 16,                              // Video statistics
       "comment_count": 49                               // Video statistics
     },
     {
@@ -68,7 +62,6 @@ The video endpoint provides information of between 1 to 50 videos and can even c
       "duration": 276,                                  // Video duration in seconds
       "view_count": 14469,                              // Video statistics
       "like_count": 464,                                // Video statistics
-      "dislike_count": 10,                              // Video statistics
       "comment_count": 77                               // Video statistics
     }
   ]
