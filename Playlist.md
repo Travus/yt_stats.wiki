@@ -3,8 +3,10 @@ The playlist endpoint gives information on between 1 and 50 playlists and can pr
 
 ---
 
+## Authorization
+In order to use this endpoint you will need to provide a YouTube Data v3 enabled key. The key can be added to the URL as a query parameter with the name `key` or in the header, also under the name `key`. See [[here|Home#getting-a-youtube-api-key]] for more information on how to get this key.
+
 ## Parameters
-* `key` - Required, YouTube Data v3 enabled key. See [[here|Home#getting-a-youtube-api-key]] for more information.
 * `id` - Required, Between 1 and 50 comma separated [[Playlist IDs|Getting-IDs#playlist-ids]].
 * `videos` - Optional, Boolean on if per-video statistics are wanted. Defaults to true.
 * `stats` - Optional, Boolean on if overall statistics are wanted. Defaults to true.
@@ -16,7 +18,7 @@ The playlist endpoint gives information on between 1 and 50 playlists and can pr
 ## Response
 ```json5
 {
-  "quota_usage": 25,                                          // The quota used by the request
+  "quota_usage": 5,                                          // The quota used by the request
   "playlists": [                                              // Playlist array, one per provided ID
     {
       "id": "PLpjK416fmKwR-wFOaITVZ4Ktx2-mm2qp7",             // Playlist ID

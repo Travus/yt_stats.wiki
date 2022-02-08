@@ -1,10 +1,12 @@
 # Video Endpoint
-The video endpoint provides information of between 1 to 50 videos and can even calculate overall statistics between the provided videos, such as total views, duration, most, least and average likes and more. It Also provides per-video statistics on views, duration, likes, and more.
+The video endpoint provides information of between 1 and 50 videos and can even calculate overall statistics between the provided videos, such as total views, duration, most, least and average likes and more. It Also provides per-video statistics on views, duration, likes, and more.
 
 ---
 
+## Authorization
+In order to use this endpoint you will need to provide a YouTube Data v3 enabled key. The key can be added to the URL as a query parameter with the name `key` or in the header, also under the name `key`. See [[here|Home#getting-a-youtube-api-key]] for more information on how to get this key.
+
 ## Parameters
-* `key` - Required, YouTube Data v3 enabled key. See [[here|Home#getting-a-youtube-api-key]] for more information.
 * `id` - Required, Between 1 and 50 comma separated [[Video IDs|Getting-IDs#video-ids]].
 * `stats` - Optional, Boolean on if overall statistics are wanted. Defaults to false.
 
@@ -13,7 +15,7 @@ The video endpoint provides information of between 1 to 50 videos and can even c
 ## Response
 ```json5
 {
-  "quota_usage": 7,                                     // The quota used by the request
+  "quota_usage": 1,                                     // The quota used by the request
   "video_stats": {                                      // Overall stats, omitted if stats=false
     "available_videos": 2,                              // Non-private and non-deleted videos
     "total_length": 514,                                // Combined length in seconds

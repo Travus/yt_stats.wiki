@@ -3,8 +3,10 @@ The channel endpoint shows information and statistics about YouTube channels.
 
 ---
 
+## Authorization
+In order to use this endpoint you will need to provide a YouTube Data v3 enabled key. The key can be added to the URL as a query parameter with the name `key` or in the header, also under the name `key`. See [[here|Home#getting-a-youtube-api-key]] for more information on how to get this key.
+
 ## Parameters
-* `key` - Required, YouTube Data v3 enabled key. See [[here|Home#getting-a-youtube-api-key]] for more information.
 * `id` - Required, Between 1 and 50 comma separated [[Channel IDs|Getting-IDs#channel-ids]].
 
 ---
@@ -12,7 +14,7 @@ The channel endpoint shows information and statistics about YouTube channels.
 ## Response
 ```json5
 {
-  "quota_usage": 7,                                     // The quota used by the request
+  "quota_usage": 1,                                     // The quota used by the request
   "channels": [                                         // Channel array, one per provided ID
     {
       "id": "UCBR8-60-B28hp2BmDPdntcQ",                 // The channel ID

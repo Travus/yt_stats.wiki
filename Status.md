@@ -1,10 +1,10 @@
 # Status Endpoint
-The status endpoint shows information relating to the REST API, as well as the current status of the YouTube API if a YouTube key is supplied. If no YouTube key is supplied the REST API information will still work, the YouTube response will simply return a `keyInvalid` error.
+The status endpoint shows information relating to the REST API, as well as the current status of the YouTube API if a YouTube key is supplied. If no YouTube key is supplied the REST API information will still work, the YouTube response will simply return a `keyMissing` error.
 
 ---
 
-## Parameters
-* `key` - Optional, YouTube Data v3 enabled key. See [[here|Home#getting-a-youtube-api-key]] for more information.
+## Authorization
+When using this endpoint you can provide a YouTube Data v3 enabled key to check the YouTube API status. The key can be added to the URL as a query parameter with the name `key` or in the header, also under the name `key`. See [[here|Home#getting-a-youtube-api-key]] for more information on how to get this key. For this endpoint, the key is optional.
 
 ---
 

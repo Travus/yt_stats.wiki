@@ -3,8 +3,10 @@ The comments endpoint lists all comments and replies of a video. These can be fi
 
 ---
 
+## Authorization
+In order to use this endpoint you will need to provide a YouTube Data v3 enabled key. The key can be added to the URL as a query parameter with the name `key` or in the header, also under the name `key`. See [[here|Home#getting-a-youtube-api-key]] for more information on how to get this key.
+
 ## Parameters
-* `key` - Required, YouTube Data v3 enabled key. See [[here|Home#getting-a-youtube-api-key]] for more information.
 * `id` - Required, The [[Video ID|Getting-IDs#video-ids]] of the video.
 
 ---
@@ -48,7 +50,7 @@ Further filtering could be added by adding more filter objects to the array, eit
 ## Response
 ```json5
 {
-  "quota_usage": 5,                                         // The quota used by the request
+  "quota_usage": 1,                                         // The quota used by the request
   "video_id": "zqfZs3Z7vy8",                                // The video ID the comments are on
   "comments": [                                             // List of matching comments and replies
     {
