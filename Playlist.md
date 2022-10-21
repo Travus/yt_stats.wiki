@@ -65,7 +65,11 @@ In order to use this endpoint you will need to provide a YouTube Data v3 enabled
           "like_count": 427,                                  // Video statistics
           "comment_count": 49                                 // Video statistics
         }
-      ]
+      ],
+      "channel_info": {                                       // Playlist creator's channel info
+        "channel_id": "UCkRfArvrzheW2E7b6SVT7vQ",             // Channel ID
+        "channel_title": "YouTube Creators"                   // Channel name
+      }
     }
   ]
 }
