@@ -72,6 +72,41 @@ To deal with this, YouTube Stats forwards the token for the next page to the use
     },
     {
       "id": "LCC.CjgKDQoLLXlsN19UMU9NSTAqJwoYVUMxb3BIVX...",  // Chat event ID
+      "type": "memberships_gifted",                           // Chat event type
+      "published_at": "2022-02-06T17:22:06.142276+00:00",     // Publish time in ISO 8601 format
+      "message": "Travus gifted 5 sample memberships",        // The message text shown in chat
+      "level": "Sample Membership Level",                     // The membership level gifted
+      "count": 5,                                             // The amount of memberships gifted
+      "gifted_by": {                                          // User details for the gift giver
+        "user_name": "Travus",                                // User name
+        "user_id": "UCsn6gKSp2XP64_PSFEnqVBg",                // User ID
+        "user_channel_url": "http://www.youtube.com/c...",    // User channel URL
+        "chat_owner": false,                                  // Bool on if user is channel owner
+        "moderator": false,                                   // Bool on if user is moderator
+        "member": true,                                       // Bool on if user is member
+        "verified": false                                     // Bool on if user is verified
+      }
+    },
+    {
+      "id": "LCC.CjgKDQoLLXlsN19UMU9NSTAqJwoYVUMxb3BIVX...",  // Chat event ID
+      "type": "gift_membership_received",                     // Chat event type
+      "published_at": "2022-02-06T17:22:06.142276+00:00",     // Publish time in ISO 8601 format
+      "message": "User was gifted a membership by...",        // The message text shown in chat
+      "level": "Sample Membership Level",                     // The membership level gifted
+      "gifted_by_id": "UCsn6gKSp2XP64_PSFEnqVBg",             // User ID of the gift giver
+      "gift_message_id": "LCC.CjgKDQoLRUx0MFlObTNCa2sqJ...",  // Chat message ID of the gift
+      "recipient": {                                          // User details for the recipient
+        "user_name": "Travus",                                // User name
+        "user_id": "UCsn6gKSp2XP64_PSFEnqVBg",                // User ID
+        "user_channel_url": "http://www.youtube.com/c...",    // User channel URL
+        "chat_owner": false,                                  // Bool on if user is channel owner
+        "moderator": false,                                   // Bool on if user is moderator
+        "member": true,                                       // Bool on if user is member
+        "verified": false                                     // Bool on if user is verified
+      }
+    },
+    {
+      "id": "LCC.CjgKDQoLLXlsN19UMU9NSTAqJwoYVUMxb3BIVX...",  // Chat event ID
       "type": "membership_milestone",                         // Chat event type
       "published_at": "2022-02-06T17:22:06.142276+00:00",     // Publish time in ISO 8601 format
       "message": "Travus is a member for 6 months: Sample",   // The message text shown in chat
